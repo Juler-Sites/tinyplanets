@@ -1,0 +1,118 @@
+.content {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	font-weight: normal;
+	position: absolute;
+	visibility: visible;
+	height: 600px;
+	width: 800px;
+	top: 156px;
+	left: 120px;
+	background-color: #000099;
+}
+.main-navbar {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #b94cff;
+	position: absolute;
+	height: 66px;
+	width: 800px;
+	left: 120px;
+	top: 90px;
+}
+.top-adblock {
+	background-color: #ffd800;
+	position: absolute;
+	height: 90px;
+	width: 800px;
+	left: 120px;
+	top: 0;
+	text-align: center;
+	background-image: url(interface-elements/sound/title-banner.jpg);
+}
+.side-navbar {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #00de05;
+	position: absolute;
+	height: 600px;
+	width: 120px;
+	left: 0px;
+	top: 156px;
+	background-image: url(interface-elements/sound/side-navbar.jpg);
+}
+.side-adblock {
+	background-color: #00e4ff;
+	height: 600px;
+	width: 160px;
+	left: 920px;
+	top: 156px;
+	position: absolute;
+}
+.text-window {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: small;
+	background-color: #ff7e00;
+	position: absolute;
+	height: 100px;
+	width: 800px;
+	left: 120px;
+	top: 756px;
+	background-image: url(interface-elements/sound/text-block.jpg);
+}
+.bottom-navbar {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #008aff;
+	position: absolute;
+	height: 44px;
+	width: 800px;
+	left: 120px;
+	top: 856px;
+	background-image: url(interface-elements/sound/base-navbar.jpg);
+	border: 0;
+}
+.block-TL {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #ff1800;
+	position: absolute;
+	height: 156px;
+	width: 120px;
+	left: 0px;
+	top: 0px;
+	background-image: url(interface-elements/sound/block-TL.jpg);
+}
+.block-TR {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #4e00ff;
+	position: absolute;
+	height: 156px;
+	width: 160px;
+	left: 920px;
+	top: 0px;
+	background-image: url(interface-elements/sound/block-TR.jpg);
+}
+.block-BL {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #004db5;
+	position: absolute;
+	height: 144px;
+	width: 120px;
+	left: 0px;
+	top: 756px;
+	background-image: url(interface-elements/sound/block-BL.jpg);
+}
+.block-BR {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	background-color: #00b10c;
+	position: absolute;
+	height: 144px;
+	width: 160px;
+	left: 920px;
+	top: 756px;
+	background-image: url(interface-elements/sound/block-BR.jpg);
+}
